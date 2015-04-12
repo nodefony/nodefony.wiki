@@ -1,3 +1,5 @@
+[Configurations](https://github.com/ccamensuli/nodefony/tree/master/src/nodefony/doc/Configurations/readme.md)
+
 [Architectures](https://github.com/ccamensuli/nodefony/tree/master/src/nodefony/doc/Architectures/readme.md)
 
-[Bundle](https://github.com/ccamensuli/nodefony/tree/master/src/nodefony/doc/Bundles/readme.md)
+[Bundles](https://github.com/ccamensuli/nodefony/tree/master/src/nodefony/doc/Bundles/readme.md)
