@@ -5,5 +5,8 @@
 
 __Table of content__
 
-- [Architectures](https://github.com/ccamensuli/nodefony/wiki/Architecture) 
-- [Configurations](https://github.com/ccamensuli/nodefony/wiki/Configurations) 
+- [Configurations](https://github.com/ccamensuli/nodefony/tree/master/src/nodefony/doc/Configurations/readme.md)
+
+- [Architectures](https://github.com/ccamensuli/nodefony/tree/master/src/nodefony/doc/Architectures/readme.md)
+
+- [Bundles](https://github.com/ccamensuli/nodefony/tree/master/src/nodefony/doc/Bundles/readme.md) 
