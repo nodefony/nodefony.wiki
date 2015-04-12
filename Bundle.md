@@ -1,1 +1,0 @@
-[Bundle](https://github.com/ccamensuli/nodefony/wiki/Configurations)
