@@ -1,1 +1,1 @@
-[Bundle](https://github.com/ccamensuli/nodefony/wiki)
+[Bundle](https://raw.githubusercontent.com/ccamensuli/nodefony/master/README.md)
