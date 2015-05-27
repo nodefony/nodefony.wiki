@@ -11,4 +11,8 @@ __Table of content__
 
 - [MVC](https://github.com/ccamensuli/nodefony/tree/master/src/nodefony/doc/MVC/readme.md)
 
+- [Router](https://github.com/ccamensuli/nodefony/tree/master/src/nodefony/doc/Router/readme.md)
+
+- [Dependency Injections](https://github.com/ccamensuli/nodefony/tree/master/src/nodefony/doc/Dependency_Injection/readme.md)
+
 - [Real Time](https://github.com/ccamensuli/nodefony/tree/master/src/nodefony/doc/RealTime/readme.md) 
